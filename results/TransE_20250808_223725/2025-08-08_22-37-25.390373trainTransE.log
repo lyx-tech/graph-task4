@@ -1,0 +1,19 @@
+2025-08-08 22-37-25 INFO     Loading data...
+2025-08-08 22-37-27 INFO     Model: TransE
+2025-08-08 22-37-27 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 22-37-27 INFO     Model Parameter Configuration:
+2025-08-08 22-37-27 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 22-37-27 INFO     Parameter entity_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-37-27 INFO     Parameter relation_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-37-28 INFO     Ramdomly Initializing Model...
+2025-08-08 22-37-28 INFO     Start Training...
+2025-08-08 22-37-28 INFO     init_step = 0
+2025-08-08 22-37-28 INFO     batch_size = 1024
+2025-08-08 22-37-28 INFO     hidden_dim = 100
+2025-08-08 22-37-28 INFO     lmbda = 0.000000
+2025-08-08 22-37-28 INFO     learning_rate = 0
+2025-08-08 22-37-39 INFO     Evaluating the model... (0/8768)
+2025-08-08 22-37-43 INFO     Evaluating the model... (200/8768)
+2025-08-08 22-37-47 INFO     Evaluating the model... (400/8768)
+2025-08-08 22-37-50 INFO     Evaluating the model... (600/8768)
+2025-08-08 22-37-54 INFO     Evaluating the model... (800/8768)

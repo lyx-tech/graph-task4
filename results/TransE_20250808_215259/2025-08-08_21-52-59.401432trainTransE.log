@@ -1,0 +1,334 @@
+2025-08-08 21-52-59 INFO     Loading data...
+2025-08-08 21-53-00 INFO     Model: TransE
+2025-08-08 21-53-00 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 21-53-00 INFO     Model Parameter Configuration:
+2025-08-08 21-53-00 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 21-53-00 INFO     Parameter entity_embedding.weight: torch.Size([14541, 50]), require_grad = True
+2025-08-08 21-53-00 INFO     Parameter relation_embedding.weight: torch.Size([14541, 50]), require_grad = True
+2025-08-08 21-53-01 INFO     Ramdomly Initializing Model...
+2025-08-08 21-53-01 INFO     Start Training...
+2025-08-08 21-53-01 INFO     init_step = 0
+2025-08-08 21-53-01 INFO     batch_size = 128
+2025-08-08 21-53-01 INFO     hidden_dim = 50
+2025-08-08 21-53-01 INFO     lmbda = 0.000000
+2025-08-08 21-53-01 INFO     learning_rate = 0
+2025-08-08 21-53-11 INFO     Evaluating the model... (0/8768)
+2025-08-08 21-53-14 INFO     Evaluating the model... (200/8768)
+2025-08-08 21-53-17 INFO     Evaluating the model... (400/8768)
+2025-08-08 21-53-20 INFO     Evaluating the model... (600/8768)
+2025-08-08 21-53-23 INFO     Evaluating the model... (800/8768)
+2025-08-08 21-53-26 INFO     Evaluating the model... (1000/8768)
+2025-08-08 21-53-29 INFO     Evaluating the model... (1200/8768)
+2025-08-08 21-53-32 INFO     Evaluating the model... (1400/8768)
+2025-08-08 21-53-35 INFO     Evaluating the model... (1600/8768)
+2025-08-08 21-53-39 INFO     Evaluating the model... (1800/8768)
+2025-08-08 21-53-42 INFO     Evaluating the model... (2000/8768)
+2025-08-08 21-53-45 INFO     Evaluating the model... (2200/8768)
+2025-08-08 21-53-48 INFO     Evaluating the model... (2400/8768)
+2025-08-08 21-53-51 INFO     Evaluating the model... (2600/8768)
+2025-08-08 21-53-55 INFO     Evaluating the model... (2800/8768)
+2025-08-08 21-53-58 INFO     Evaluating the model... (3000/8768)
+2025-08-08 21-54-01 INFO     Evaluating the model... (3200/8768)
+2025-08-08 21-54-04 INFO     Evaluating the model... (3400/8768)
+2025-08-08 21-54-07 INFO     Evaluating the model... (3600/8768)
+2025-08-08 21-54-10 INFO     Evaluating the model... (3800/8768)
+2025-08-08 21-54-13 INFO     Evaluating the model... (4000/8768)
+2025-08-08 21-54-17 INFO     Evaluating the model... (4200/8768)
+2025-08-08 21-54-25 INFO     Evaluating the model... (4400/8768)
+2025-08-08 21-54-30 INFO     Evaluating the model... (4600/8768)
+2025-08-08 21-54-35 INFO     Evaluating the model... (4800/8768)
+2025-08-08 21-54-39 INFO     Evaluating the model... (5000/8768)
+2025-08-08 21-54-44 INFO     Evaluating the model... (5200/8768)
+2025-08-08 21-54-49 INFO     Evaluating the model... (5400/8768)
+2025-08-08 21-54-54 INFO     Evaluating the model... (5600/8768)
+2025-08-08 21-54-58 INFO     Evaluating the model... (5800/8768)
+2025-08-08 21-55-04 INFO     Evaluating the model... (6000/8768)
+2025-08-08 21-55-09 INFO     Evaluating the model... (6200/8768)
+2025-08-08 21-55-15 INFO     Evaluating the model... (6400/8768)
+2025-08-08 21-55-19 INFO     Evaluating the model... (6600/8768)
+2025-08-08 21-55-24 INFO     Evaluating the model... (6800/8768)
+2025-08-08 21-55-27 INFO     Evaluating the model... (7000/8768)
+2025-08-08 21-55-30 INFO     Evaluating the model... (7200/8768)
+2025-08-08 21-55-34 INFO     Evaluating the model... (7400/8768)
+2025-08-08 21-55-37 INFO     Evaluating the model... (7600/8768)
+2025-08-08 21-55-40 INFO     Evaluating the model... (7800/8768)
+2025-08-08 21-55-43 INFO     Evaluating the model... (8000/8768)
+2025-08-08 21-55-46 INFO     Evaluating the model... (8200/8768)
+2025-08-08 21-55-49 INFO     Evaluating the model... (8400/8768)
+2025-08-08 21-55-52 INFO     Evaluating the model... (8600/8768)
+2025-08-08 21-55-55 INFO     Training average loss at step 0: 4.086794
+2025-08-08 21-55-55 INFO     Evaluating on Valid Dataset...
+2025-08-08 21-55-59 INFO     Evaluating the model... (0/8768)
+2025-08-08 21-56-02 INFO     Evaluating the model... (200/8768)
+2025-08-08 21-56-06 INFO     Evaluating the model... (400/8768)
+2025-08-08 21-56-09 INFO     Evaluating the model... (600/8768)
+2025-08-08 21-56-12 INFO     Evaluating the model... (800/8768)
+2025-08-08 21-56-15 INFO     Evaluating the model... (1000/8768)
+2025-08-08 21-56-18 INFO     Evaluating the model... (1200/8768)
+2025-08-08 21-56-21 INFO     Evaluating the model... (1400/8768)
+2025-08-08 21-56-24 INFO     Evaluating the model... (1600/8768)
+2025-08-08 21-56-27 INFO     Evaluating the model... (1800/8768)
+2025-08-08 21-56-31 INFO     Evaluating the model... (2000/8768)
+2025-08-08 21-56-34 INFO     Evaluating the model... (2200/8768)
+2025-08-08 21-56-37 INFO     Evaluating the model... (2400/8768)
+2025-08-08 21-56-40 INFO     Evaluating the model... (2600/8768)
+2025-08-08 21-56-43 INFO     Evaluating the model... (2800/8768)
+2025-08-08 21-56-46 INFO     Evaluating the model... (3000/8768)
+2025-08-08 21-56-49 INFO     Evaluating the model... (3200/8768)
+2025-08-08 21-56-52 INFO     Evaluating the model... (3400/8768)
+2025-08-08 21-56-55 INFO     Evaluating the model... (3600/8768)
+2025-08-08 21-56-58 INFO     Evaluating the model... (3800/8768)
+2025-08-08 21-57-01 INFO     Evaluating the model... (4000/8768)
+2025-08-08 21-57-04 INFO     Evaluating the model... (4200/8768)
+2025-08-08 21-57-12 INFO     Evaluating the model... (4400/8768)
+2025-08-08 21-57-15 INFO     Evaluating the model... (4600/8768)
+2025-08-08 21-57-18 INFO     Evaluating the model... (4800/8768)
+2025-08-08 21-57-22 INFO     Evaluating the model... (5000/8768)
+2025-08-08 21-57-25 INFO     Evaluating the model... (5200/8768)
+2025-08-08 21-57-28 INFO     Evaluating the model... (5400/8768)
+2025-08-08 21-57-31 INFO     Evaluating the model... (5600/8768)
+2025-08-08 21-57-34 INFO     Evaluating the model... (5800/8768)
+2025-08-08 21-57-37 INFO     Evaluating the model... (6000/8768)
+2025-08-08 21-57-40 INFO     Evaluating the model... (6200/8768)
+2025-08-08 21-57-43 INFO     Evaluating the model... (6400/8768)
+2025-08-08 21-57-46 INFO     Evaluating the model... (6600/8768)
+2025-08-08 21-57-49 INFO     Evaluating the model... (6800/8768)
+2025-08-08 21-57-52 INFO     Evaluating the model... (7000/8768)
+2025-08-08 21-57-55 INFO     Evaluating the model... (7200/8768)
+2025-08-08 21-57-58 INFO     Evaluating the model... (7400/8768)
+2025-08-08 21-58-01 INFO     Evaluating the model... (7600/8768)
+2025-08-08 21-58-05 INFO     Evaluating the model... (7800/8768)
+2025-08-08 21-58-08 INFO     Evaluating the model... (8000/8768)
+2025-08-08 21-58-11 INFO     Evaluating the model... (8200/8768)
+2025-08-08 21-58-14 INFO     Evaluating the model... (8400/8768)
+2025-08-08 21-58-17 INFO     Evaluating the model... (8600/8768)
+2025-08-08 21-58-19 INFO     Valid MRR at step 0: 0.005598
+2025-08-08 21-58-19 INFO     Valid MR at step 0: 7173.544397
+2025-08-08 21-58-19 INFO     Valid HITS@1 at step 0: 0.004904
+2025-08-08 21-58-19 INFO     Valid HITS@3 at step 0: 0.005190
+2025-08-08 21-58-19 INFO     Valid HITS@10 at step 0: 0.005560
+2025-08-08 21-58-19 INFO     Valid MRR_N-N_head at step 0: 0.000477
+2025-08-08 21-58-19 INFO     Valid MR_N-N_head at step 0: 7306.916106
+2025-08-08 21-58-19 INFO     Valid HITS@1_N-N_head at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@3_N-N_head at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@10_N-N_head at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid MRR_N-1_head at step 0: 0.000824
+2025-08-08 21-58-19 INFO     Valid MR_N-1_head at step 0: 7148.013341
+2025-08-08 21-58-19 INFO     Valid HITS@1_N-1_head at step 0: 0.000119
+2025-08-08 21-58-19 INFO     Valid HITS@3_N-1_head at step 0: 0.000357
+2025-08-08 21-58-19 INFO     Valid HITS@10_N-1_head at step 0: 0.000715
+2025-08-08 21-58-19 INFO     Valid MRR_1-N_head at step 0: 0.000611
+2025-08-08 21-58-19 INFO     Valid MR_1-N_head at step 0: 7255.210896
+2025-08-08 21-58-19 INFO     Valid HITS@1_1-N_head at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@3_1-N_head at step 0: 0.000220
+2025-08-08 21-58-19 INFO     Valid HITS@10_1-N_head at step 0: 0.000220
+2025-08-08 21-58-19 INFO     Valid MRR_1-1_head at step 0: 0.043097
+2025-08-08 21-58-19 INFO     Valid MR_1-1_head at step 0: 6818.909753
+2025-08-08 21-58-19 INFO     Valid HITS@1_1-1_head at step 0: 0.042213
+2025-08-08 21-58-19 INFO     Valid HITS@3_1-1_head at step 0: 0.043183
+2025-08-08 21-58-19 INFO     Valid HITS@10_1-1_head at step 0: 0.043183
+2025-08-08 21-58-19 INFO     Valid MRR_N-N_tail at step 0: 0.000589
+2025-08-08 21-58-19 INFO     Valid MR_N-N_tail at step 0: 7169.699248
+2025-08-08 21-58-19 INFO     Valid HITS@1_N-N_tail at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@3_N-N_tail at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@10_N-N_tail at step 0: 0.000396
+2025-08-08 21-58-19 INFO     Valid MRR_N-1_tail at step 0: 0.000883
+2025-08-08 21-58-19 INFO     Valid MR_N-1_tail at step 0: 7247.878737
+2025-08-08 21-58-19 INFO     Valid HITS@1_N-1_tail at step 0: 0.000238
+2025-08-08 21-58-19 INFO     Valid HITS@3_N-1_tail at step 0: 0.000357
+2025-08-08 21-58-19 INFO     Valid HITS@10_N-1_tail at step 0: 0.001072
+2025-08-08 21-58-19 INFO     Valid MRR_1-N_tail at step 0: 0.000533
+2025-08-08 21-58-19 INFO     Valid MR_1-N_tail at step 0: 7216.692882
+2025-08-08 21-58-19 INFO     Valid HITS@1_1-N_tail at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@3_1-N_tail at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid HITS@10_1-N_tail at step 0: 0.000000
+2025-08-08 21-58-19 INFO     Valid MRR_1-1_tail at step 0: 0.041362
+2025-08-08 21-58-19 INFO     Valid MR_1-1_tail at step 0: 6894.906356
+2025-08-08 21-58-19 INFO     Valid HITS@1_1-1_tail at step 0: 0.039787
+2025-08-08 21-58-19 INFO     Valid HITS@3_1-1_tail at step 0: 0.041727
+2025-08-08 21-58-19 INFO     Valid HITS@10_1-1_tail at step 0: 0.043183
+2025-08-08 21-58-19 INFO     Max MRR, now evaluate test dataset
+2025-08-08 21-58-33 INFO     Evaluating the model... (0/8768)
+2025-08-08 21-58-36 INFO     Evaluating the model... (200/8768)
+2025-08-08 21-58-39 INFO     Evaluating the model... (400/8768)
+2025-08-08 21-58-42 INFO     Evaluating the model... (600/8768)
+2025-08-08 21-58-45 INFO     Evaluating the model... (800/8768)
+2025-08-08 21-58-48 INFO     Evaluating the model... (1000/8768)
+2025-08-08 21-58-51 INFO     Evaluating the model... (1200/8768)
+2025-08-08 21-58-54 INFO     Evaluating the model... (1400/8768)
+2025-08-08 21-58-57 INFO     Evaluating the model... (1600/8768)
+2025-08-08 21-59-00 INFO     Evaluating the model... (1800/8768)
+2025-08-08 21-59-04 INFO     Evaluating the model... (2000/8768)
+2025-08-08 21-59-07 INFO     Evaluating the model... (2200/8768)
+2025-08-08 21-59-10 INFO     Evaluating the model... (2400/8768)
+2025-08-08 21-59-13 INFO     Evaluating the model... (2600/8768)
+2025-08-08 21-59-16 INFO     Evaluating the model... (2800/8768)
+2025-08-08 21-59-19 INFO     Evaluating the model... (3000/8768)
+2025-08-08 21-59-22 INFO     Evaluating the model... (3200/8768)
+2025-08-08 21-59-25 INFO     Evaluating the model... (3400/8768)
+2025-08-08 21-59-28 INFO     Evaluating the model... (3600/8768)
+2025-08-08 21-59-31 INFO     Evaluating the model... (3800/8768)
+2025-08-08 21-59-35 INFO     Evaluating the model... (4000/8768)
+2025-08-08 21-59-38 INFO     Evaluating the model... (4200/8768)
+2025-08-08 21-59-45 INFO     Evaluating the model... (4400/8768)
+2025-08-08 21-59-48 INFO     Evaluating the model... (4600/8768)
+2025-08-08 21-59-51 INFO     Evaluating the model... (4800/8768)
+2025-08-08 21-59-54 INFO     Evaluating the model... (5000/8768)
+2025-08-08 21-59-57 INFO     Evaluating the model... (5200/8768)
+2025-08-08 21-59-59 INFO     Evaluating the model... (5400/8768)
+2025-08-08 22-00-02 INFO     Evaluating the model... (5600/8768)
+2025-08-08 22-00-05 INFO     Evaluating the model... (5800/8768)
+2025-08-08 22-00-08 INFO     Evaluating the model... (6000/8768)
+2025-08-08 22-00-11 INFO     Evaluating the model... (6200/8768)
+2025-08-08 22-00-13 INFO     Evaluating the model... (6400/8768)
+2025-08-08 22-00-16 INFO     Evaluating the model... (6600/8768)
+2025-08-08 22-00-19 INFO     Evaluating the model... (6800/8768)
+2025-08-08 22-00-22 INFO     Evaluating the model... (7000/8768)
+2025-08-08 22-00-25 INFO     Evaluating the model... (7200/8768)
+2025-08-08 22-00-28 INFO     Evaluating the model... (7400/8768)
+2025-08-08 22-00-31 INFO     Evaluating the model... (7600/8768)
+2025-08-08 22-00-34 INFO     Evaluating the model... (7800/8768)
+2025-08-08 22-00-37 INFO     Evaluating the model... (8000/8768)
+2025-08-08 22-00-40 INFO     Evaluating the model... (8200/8768)
+2025-08-08 22-00-44 INFO     Evaluating the model... (8400/8768)
+2025-08-08 22-00-47 INFO     Evaluating the model... (8600/8768)
+2025-08-08 22-00-50 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-00-54 INFO     Evaluating the model... (0/8768)
+2025-08-08 22-00-57 INFO     Evaluating the model... (200/8768)
+2025-08-08 22-01-00 INFO     Evaluating the model... (400/8768)
+2025-08-08 22-01-03 INFO     Evaluating the model... (600/8768)
+2025-08-08 22-01-06 INFO     Evaluating the model... (800/8768)
+2025-08-08 22-01-09 INFO     Evaluating the model... (1000/8768)
+2025-08-08 22-01-12 INFO     Evaluating the model... (1200/8768)
+2025-08-08 22-01-14 INFO     Evaluating the model... (1400/8768)
+2025-08-08 22-01-17 INFO     Evaluating the model... (1600/8768)
+2025-08-08 22-01-20 INFO     Evaluating the model... (1800/8768)
+2025-08-08 22-01-23 INFO     Evaluating the model... (2000/8768)
+2025-08-08 22-01-25 INFO     Evaluating the model... (2200/8768)
+2025-08-08 22-01-28 INFO     Evaluating the model... (2400/8768)
+2025-08-08 22-01-31 INFO     Evaluating the model... (2600/8768)
+2025-08-08 22-01-34 INFO     Evaluating the model... (2800/8768)
+2025-08-08 22-01-37 INFO     Evaluating the model... (3000/8768)
+2025-08-08 22-01-39 INFO     Evaluating the model... (3200/8768)
+2025-08-08 22-01-43 INFO     Evaluating the model... (3400/8768)
+2025-08-08 22-01-46 INFO     Evaluating the model... (3600/8768)
+2025-08-08 22-01-49 INFO     Evaluating the model... (3800/8768)
+2025-08-08 22-01-52 INFO     Evaluating the model... (4000/8768)
+2025-08-08 22-01-55 INFO     Evaluating the model... (4200/8768)
+2025-08-08 22-02-03 INFO     Evaluating the model... (4400/8768)
+2025-08-08 22-02-06 INFO     Evaluating the model... (4600/8768)
+2025-08-08 22-02-10 INFO     Evaluating the model... (4800/8768)
+2025-08-08 22-02-13 INFO     Evaluating the model... (5000/8768)
+2025-08-08 22-02-16 INFO     Evaluating the model... (5200/8768)
+2025-08-08 22-02-19 INFO     Evaluating the model... (5400/8768)
+2025-08-08 22-02-22 INFO     Evaluating the model... (5600/8768)
+2025-08-08 22-02-25 INFO     Evaluating the model... (5800/8768)
+2025-08-08 22-02-28 INFO     Evaluating the model... (6000/8768)
+2025-08-08 22-02-31 INFO     Evaluating the model... (6200/8768)
+2025-08-08 22-02-34 INFO     Evaluating the model... (6400/8768)
+2025-08-08 22-02-36 INFO     Evaluating the model... (6600/8768)
+2025-08-08 22-02-39 INFO     Evaluating the model... (6800/8768)
+2025-08-08 22-02-42 INFO     Evaluating the model... (7000/8768)
+2025-08-08 22-02-45 INFO     Evaluating the model... (7200/8768)
+2025-08-08 22-02-47 INFO     Evaluating the model... (7400/8768)
+2025-08-08 22-02-50 INFO     Evaluating the model... (7600/8768)
+2025-08-08 22-02-53 INFO     Evaluating the model... (7800/8768)
+2025-08-08 22-02-56 INFO     Evaluating the model... (8000/8768)
+2025-08-08 22-02-58 INFO     Evaluating the model... (8200/8768)
+2025-08-08 22-03-01 INFO     Evaluating the model... (8400/8768)
+2025-08-08 22-03-04 INFO     Evaluating the model... (8600/8768)
+2025-08-08 22-03-07 INFO     Valid MRR at step 200: 0.005576
+2025-08-08 22-03-07 INFO     Valid MR at step 200: 7257.592387
+2025-08-08 22-03-07 INFO     Valid HITS@1 at step 200: 0.004904
+2025-08-08 22-03-07 INFO     Valid HITS@3 at step 200: 0.005161
+2025-08-08 22-03-07 INFO     Valid HITS@10 at step 200: 0.005674
+2025-08-08 22-03-07 INFO     Valid MRR_N-N_head at step 200: 0.000490
+2025-08-08 22-03-07 INFO     Valid MR_N-N_head at step 200: 7306.229521
+2025-08-08 22-03-07 INFO     Valid HITS@1_N-N_head at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@3_N-N_head at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@10_N-N_head at step 200: 0.000396
+2025-08-08 22-03-07 INFO     Valid MRR_N-1_head at step 200: 0.000820
+2025-08-08 22-03-07 INFO     Valid MR_N-1_head at step 200: 7148.375819
+2025-08-08 22-03-07 INFO     Valid HITS@1_N-1_head at step 200: 0.000119
+2025-08-08 22-03-07 INFO     Valid HITS@3_N-1_head at step 200: 0.000357
+2025-08-08 22-03-07 INFO     Valid HITS@10_N-1_head at step 200: 0.000715
+2025-08-08 22-03-07 INFO     Valid MRR_1-N_head at step 200: 0.000614
+2025-08-08 22-03-07 INFO     Valid MR_1-N_head at step 200: 7256.819859
+2025-08-08 22-03-07 INFO     Valid HITS@1_1-N_head at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@3_1-N_head at step 200: 0.000220
+2025-08-08 22-03-07 INFO     Valid HITS@10_1-N_head at step 200: 0.000220
+2025-08-08 22-03-07 INFO     Valid MRR_1-1_head at step 200: 0.043100
+2025-08-08 22-03-07 INFO     Valid MR_1-1_head at step 200: 6817.189714
+2025-08-08 22-03-07 INFO     Valid HITS@1_1-1_head at step 200: 0.042213
+2025-08-08 22-03-07 INFO     Valid HITS@3_1-1_head at step 200: 0.043183
+2025-08-08 22-03-07 INFO     Valid HITS@10_1-1_head at step 200: 0.043183
+2025-08-08 22-03-07 INFO     Valid MRR_N-N_tail at step 200: 0.000565
+2025-08-08 22-03-07 INFO     Valid MR_N-N_tail at step 200: 7288.879699
+2025-08-08 22-03-07 INFO     Valid HITS@1_N-N_tail at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@3_N-N_tail at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@10_N-N_tail at step 200: 0.000791
+2025-08-08 22-03-07 INFO     Valid MRR_N-1_tail at step 200: 0.000816
+2025-08-08 22-03-07 INFO     Valid MR_N-1_tail at step 200: 7554.752353
+2025-08-08 22-03-07 INFO     Valid HITS@1_N-1_tail at step 200: 0.000238
+2025-08-08 22-03-07 INFO     Valid HITS@3_N-1_tail at step 200: 0.000238
+2025-08-08 22-03-07 INFO     Valid HITS@10_N-1_tail at step 200: 0.001191
+2025-08-08 22-03-07 INFO     Valid MRR_1-N_tail at step 200: 0.000537
+2025-08-08 22-03-07 INFO     Valid MR_1-N_tail at step 200: 7224.481327
+2025-08-08 22-03-07 INFO     Valid HITS@1_1-N_tail at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@3_1-N_tail at step 200: 0.000000
+2025-08-08 22-03-07 INFO     Valid HITS@10_1-N_tail at step 200: 0.000220
+2025-08-08 22-03-07 INFO     Valid MRR_1-1_tail at step 200: 0.041280
+2025-08-08 22-03-07 INFO     Valid MR_1-1_tail at step 200: 6909.292576
+2025-08-08 22-03-07 INFO     Valid HITS@1_1-1_tail at step 200: 0.039787
+2025-08-08 22-03-07 INFO     Valid HITS@3_1-1_tail at step 200: 0.041727
+2025-08-08 22-03-07 INFO     Valid HITS@10_1-1_tail at step 200: 0.043183
+2025-08-08 22-03-28 INFO     Evaluating the model... (0/8768)
+2025-08-08 22-03-30 INFO     Evaluating the model... (200/8768)
+2025-08-08 22-03-34 INFO     Evaluating the model... (400/8768)
+2025-08-08 22-03-37 INFO     Evaluating the model... (600/8768)
+2025-08-08 22-03-40 INFO     Evaluating the model... (800/8768)
+2025-08-08 22-03-43 INFO     Evaluating the model... (1000/8768)
+2025-08-08 22-03-46 INFO     Evaluating the model... (1200/8768)
+2025-08-08 22-03-49 INFO     Evaluating the model... (1400/8768)
+2025-08-08 22-03-52 INFO     Evaluating the model... (1600/8768)
+2025-08-08 22-03-56 INFO     Evaluating the model... (1800/8768)
+2025-08-08 22-03-59 INFO     Evaluating the model... (2000/8768)
+2025-08-08 22-04-02 INFO     Evaluating the model... (2200/8768)
+2025-08-08 22-04-05 INFO     Evaluating the model... (2400/8768)
+2025-08-08 22-04-08 INFO     Evaluating the model... (2600/8768)
+2025-08-08 22-04-11 INFO     Evaluating the model... (2800/8768)
+2025-08-08 22-04-14 INFO     Evaluating the model... (3000/8768)
+2025-08-08 22-04-17 INFO     Evaluating the model... (3200/8768)
+2025-08-08 22-04-21 INFO     Evaluating the model... (3400/8768)
+2025-08-08 22-04-24 INFO     Evaluating the model... (3600/8768)
+2025-08-08 22-04-27 INFO     Evaluating the model... (3800/8768)
+2025-08-08 22-04-30 INFO     Evaluating the model... (4000/8768)
+2025-08-08 22-04-33 INFO     Evaluating the model... (4200/8768)
+2025-08-08 22-04-40 INFO     Evaluating the model... (4400/8768)
+2025-08-08 22-04-43 INFO     Evaluating the model... (4600/8768)
+2025-08-08 22-04-46 INFO     Evaluating the model... (4800/8768)
+2025-08-08 22-04-50 INFO     Evaluating the model... (5000/8768)
+2025-08-08 22-04-53 INFO     Evaluating the model... (5200/8768)
+2025-08-08 22-04-56 INFO     Evaluating the model... (5400/8768)
+2025-08-08 22-04-59 INFO     Evaluating the model... (5600/8768)
+2025-08-08 22-05-02 INFO     Evaluating the model... (5800/8768)
+2025-08-08 22-05-05 INFO     Evaluating the model... (6000/8768)
+2025-08-08 22-05-08 INFO     Evaluating the model... (6200/8768)
+2025-08-08 22-05-11 INFO     Evaluating the model... (6400/8768)
+2025-08-08 22-05-14 INFO     Evaluating the model... (6600/8768)
+2025-08-08 22-05-18 INFO     Evaluating the model... (6800/8768)
+2025-08-08 22-05-21 INFO     Evaluating the model... (7000/8768)
+2025-08-08 22-05-24 INFO     Evaluating the model... (7200/8768)
+2025-08-08 22-05-28 INFO     Evaluating the model... (7400/8768)
+2025-08-08 22-05-31 INFO     Evaluating the model... (7600/8768)
+2025-08-08 22-05-33 INFO     Evaluating the model... (7800/8768)
+2025-08-08 22-05-36 INFO     Evaluating the model... (8000/8768)
+2025-08-08 22-05-39 INFO     Evaluating the model... (8200/8768)
+2025-08-08 22-05-42 INFO     Evaluating the model... (8400/8768)
+2025-08-08 22-05-45 INFO     Evaluating the model... (8600/8768)
+2025-08-08 22-05-48 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-05-52 INFO     Evaluating the model... (0/8768)
+2025-08-08 22-05-55 INFO     Evaluating the model... (200/8768)
+2025-08-08 22-05-58 INFO     Evaluating the model... (400/8768)
+2025-08-08 22-06-01 INFO     Evaluating the model... (600/8768)
+2025-08-08 22-06-03 INFO     Evaluating the model... (800/8768)

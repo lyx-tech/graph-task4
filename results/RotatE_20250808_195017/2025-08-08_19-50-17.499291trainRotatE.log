@@ -1,0 +1,16 @@
+2025-08-08 19-50-17 INFO     Loading data...
+2025-08-08 19-50-18 INFO     Model: RotatE
+2025-08-08 19-50-18 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 19-50-18 INFO     Model Parameter Configuration:
+2025-08-08 19-50-18 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 19-50-18 INFO     Parameter entity_embedding.weight: torch.Size([14541, 200]), require_grad = True
+2025-08-08 19-50-18 INFO     Parameter relation_embedding.weight: torch.Size([237, 100]), require_grad = True
+2025-08-08 19-50-19 INFO     Ramdomly Initializing Model...
+2025-08-08 19-50-19 INFO     Start Training...
+2025-08-08 19-50-19 INFO     init_step = 0
+2025-08-08 19-50-19 INFO     batch_size = 64
+2025-08-08 19-50-19 INFO     hidden_dim = 100
+2025-08-08 19-50-19 INFO     lmbda = 0.000000
+2025-08-08 19-50-19 INFO     learning_rate = 0
+2025-08-08 19-50-31 INFO     Evaluating the model... (0/8768)
+2025-08-08 19-51-20 INFO     Evaluating the model... (100/8768)

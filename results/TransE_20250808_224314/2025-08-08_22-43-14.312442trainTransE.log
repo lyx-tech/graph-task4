@@ -1,0 +1,359 @@
+2025-08-08 22-43-14 INFO     Loading data...
+2025-08-08 22-43-15 INFO     Model: TransE
+2025-08-08 22-43-15 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 22-43-15 INFO     Model Parameter Configuration:
+2025-08-08 22-43-15 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 22-43-15 INFO     Parameter entity_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-43-15 INFO     Parameter relation_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-43-15 INFO     Ramdomly Initializing Model...
+2025-08-08 22-43-15 INFO     Start Training...
+2025-08-08 22-43-15 INFO     init_step = 0
+2025-08-08 22-43-16 INFO     batch_size = 1024
+2025-08-08 22-43-16 INFO     hidden_dim = 100
+2025-08-08 22-43-16 INFO     lmbda = 0.000000
+2025-08-08 22-43-16 INFO     learning_rate = 0
+2025-08-08 22-43-26 INFO     Evaluating the model... (0/878)
+2025-08-08 22-43-30 INFO     Evaluating the model... (200/878)
+2025-08-08 22-43-33 INFO     Evaluating the model... (400/878)
+2025-08-08 22-43-41 INFO     Evaluating the model... (600/878)
+2025-08-08 22-43-45 INFO     Evaluating the model... (800/878)
+2025-08-08 22-43-47 INFO     Training average loss at step 0: 5.178931
+2025-08-08 22-43-47 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-43-51 INFO     Evaluating the model... (0/878)
+2025-08-08 22-43-54 INFO     Evaluating the model... (200/878)
+2025-08-08 22-43-58 INFO     Evaluating the model... (400/878)
+2025-08-08 22-44-05 INFO     Evaluating the model... (600/878)
+2025-08-08 22-44-09 INFO     Evaluating the model... (800/878)
+2025-08-08 22-44-11 INFO     Valid MRR at step 0: 0.005021
+2025-08-08 22-44-11 INFO     Valid MR at step 0: 7960.868226
+2025-08-08 22-44-11 INFO     Valid HITS@1 at step 0: 0.004564
+2025-08-08 22-44-11 INFO     Valid HITS@3 at step 0: 0.004564
+2025-08-08 22-44-11 INFO     Valid HITS@10 at step 0: 0.004564
+2025-08-08 22-44-11 INFO     Valid MRR_N-N_head at step 0: 0.000518
+2025-08-08 22-44-11 INFO     Valid MR_N-N_head at step 0: 7187.909763
+2025-08-08 22-44-11 INFO     Valid HITS@1_N-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@3_N-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@10_N-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid MRR_N-1_head at step 0: 0.003324
+2025-08-08 22-44-11 INFO     Valid MR_N-1_head at step 0: 7287.181575
+2025-08-08 22-44-11 INFO     Valid HITS@1_N-1_head at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid HITS@3_N-1_head at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid HITS@10_N-1_head at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid MRR_1-N_head at step 0: 0.000499
+2025-08-08 22-44-11 INFO     Valid MR_1-N_head at step 0: 7305.481229
+2025-08-08 22-44-11 INFO     Valid HITS@1_1-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@3_1-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@10_1-N_head at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid MRR_1-1_head at step 0: 0.171669
+2025-08-08 22-44-11 INFO     Valid MR_1-1_head at step 0: 5264.571429
+2025-08-08 22-44-11 INFO     Valid HITS@1_1-1_head at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Valid HITS@3_1-1_head at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Valid HITS@10_1-1_head at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Valid MRR_N-N_tail at step 0: 0.000420
+2025-08-08 22-44-11 INFO     Valid MR_N-N_tail at step 0: 8067.785503
+2025-08-08 22-44-11 INFO     Valid HITS@1_N-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@3_N-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@10_N-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid MRR_N-1_tail at step 0: 0.002914
+2025-08-08 22-44-11 INFO     Valid MR_N-1_tail at step 0: 9714.540721
+2025-08-08 22-44-11 INFO     Valid HITS@1_N-1_tail at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid HITS@3_N-1_tail at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid HITS@10_N-1_tail at step 0: 0.002670
+2025-08-08 22-44-11 INFO     Valid MRR_1-N_tail at step 0: 0.000467
+2025-08-08 22-44-11 INFO     Valid MR_1-N_tail at step 0: 7880.498294
+2025-08-08 22-44-11 INFO     Valid HITS@1_1-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@3_1-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid HITS@10_1-N_tail at step 0: 0.000000
+2025-08-08 22-44-11 INFO     Valid MRR_1-1_tail at step 0: 0.171609
+2025-08-08 22-44-11 INFO     Valid MR_1-1_tail at step 0: 6568.914286
+2025-08-08 22-44-11 INFO     Valid HITS@1_1-1_tail at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Valid HITS@3_1-1_tail at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Valid HITS@10_1-1_tail at step 0: 0.171429
+2025-08-08 22-44-11 INFO     Max MRR, now evaluate test dataset
+2025-08-08 22-45-18 INFO     Evaluating the model... (0/878)
+2025-08-08 22-45-22 INFO     Evaluating the model... (200/878)
+2025-08-08 22-45-26 INFO     Evaluating the model... (400/878)
+2025-08-08 22-45-34 INFO     Evaluating the model... (600/878)
+2025-08-08 22-45-38 INFO     Evaluating the model... (800/878)
+2025-08-08 22-45-40 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-45-44 INFO     Evaluating the model... (0/878)
+2025-08-08 22-45-48 INFO     Evaluating the model... (200/878)
+2025-08-08 22-45-52 INFO     Evaluating the model... (400/878)
+2025-08-08 22-46-00 INFO     Evaluating the model... (600/878)
+2025-08-08 22-46-04 INFO     Evaluating the model... (800/878)
+2025-08-08 22-46-06 INFO     Valid MRR at step 200: 0.024289
+2025-08-08 22-46-06 INFO     Valid MR at step 200: 8229.523103
+2025-08-08 22-46-06 INFO     Valid HITS@1 at step 200: 0.011124
+2025-08-08 22-46-06 INFO     Valid HITS@3 at step 200: 0.021107
+2025-08-08 22-46-06 INFO     Valid HITS@10 at step 200: 0.053052
+2025-08-08 22-46-06 INFO     Valid MRR_N-N_head at step 200: 0.062445
+2025-08-08 22-46-06 INFO     Valid MR_N-N_head at step 200: 2555.208580
+2025-08-08 22-46-06 INFO     Valid HITS@1_N-N_head at step 200: 0.026627
+2025-08-08 22-46-06 INFO     Valid HITS@3_N-N_head at step 200: 0.053254
+2025-08-08 22-46-06 INFO     Valid HITS@10_N-N_head at step 200: 0.139053
+2025-08-08 22-46-06 INFO     Valid MRR_N-1_head at step 200: 0.002774
+2025-08-08 22-46-06 INFO     Valid MR_N-1_head at step 200: 6419.769025
+2025-08-08 22-46-06 INFO     Valid HITS@1_N-1_head at step 200: 0.001335
+2025-08-08 22-46-06 INFO     Valid HITS@3_N-1_head at step 200: 0.001335
+2025-08-08 22-46-06 INFO     Valid HITS@10_N-1_head at step 200: 0.002670
+2025-08-08 22-46-06 INFO     Valid MRR_1-N_head at step 200: 0.136736
+2025-08-08 22-46-06 INFO     Valid MR_1-N_head at step 200: 1604.774744
+2025-08-08 22-46-06 INFO     Valid HITS@1_1-N_head at step 200: 0.068259
+2025-08-08 22-46-06 INFO     Valid HITS@3_1-N_head at step 200: 0.126280
+2025-08-08 22-46-06 INFO     Valid HITS@10_1-N_head at step 200: 0.300341
+2025-08-08 22-46-06 INFO     Valid MRR_1-1_head at step 200: 0.011766
+2025-08-08 22-46-06 INFO     Valid MR_1-1_head at step 200: 5293.485714
+2025-08-08 22-46-06 INFO     Valid HITS@1_1-1_head at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@3_1-1_head at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@10_1-1_head at step 200: 0.057143
+2025-08-08 22-46-06 INFO     Valid MRR_N-N_tail at step 200: 0.000241
+2025-08-08 22-46-06 INFO     Valid MR_N-N_tail at step 200: 12407.065089
+2025-08-08 22-46-06 INFO     Valid HITS@1_N-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@3_N-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@10_N-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid MRR_N-1_tail at step 200: 0.000082
+2025-08-08 22-46-06 INFO     Valid MR_N-1_tail at step 200: 13939.867824
+2025-08-08 22-46-06 INFO     Valid HITS@1_N-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@3_N-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@10_N-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid MRR_1-N_tail at step 200: 0.000550
+2025-08-08 22-46-06 INFO     Valid MR_1-N_tail at step 200: 8571.566553
+2025-08-08 22-46-06 INFO     Valid HITS@1_1-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@3_1-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@10_1-N_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid MRR_1-1_tail at step 200: 0.000188
+2025-08-08 22-46-06 INFO     Valid MR_1-1_tail at step 200: 9197.228571
+2025-08-08 22-46-06 INFO     Valid HITS@1_1-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@3_1-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Valid HITS@10_1-1_tail at step 200: 0.000000
+2025-08-08 22-46-06 INFO     Max MRR, now evaluate test dataset
+2025-08-08 22-47-16 INFO     Evaluating the model... (0/878)
+2025-08-08 22-47-21 INFO     Evaluating the model... (200/878)
+2025-08-08 22-47-24 INFO     Evaluating the model... (400/878)
+2025-08-08 22-47-35 INFO     Evaluating the model... (600/878)
+2025-08-08 22-47-39 INFO     Evaluating the model... (800/878)
+2025-08-08 22-47-40 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-47-45 INFO     Evaluating the model... (0/878)
+2025-08-08 22-47-48 INFO     Evaluating the model... (200/878)
+2025-08-08 22-47-52 INFO     Evaluating the model... (400/878)
+2025-08-08 22-48-01 INFO     Evaluating the model... (600/878)
+2025-08-08 22-48-05 INFO     Evaluating the model... (800/878)
+2025-08-08 22-48-06 INFO     Valid MRR at step 400: 0.030352
+2025-08-08 22-48-06 INFO     Valid MR at step 400: 8061.874786
+2025-08-08 22-48-06 INFO     Valid HITS@1 at step 400: 0.012835
+2025-08-08 22-48-06 INFO     Valid HITS@3 at step 400: 0.029378
+2025-08-08 22-48-06 INFO     Valid HITS@10 at step 400: 0.066172
+2025-08-08 22-48-06 INFO     Valid MRR_N-N_head at step 400: 0.071729
+2025-08-08 22-48-06 INFO     Valid MR_N-N_head at step 400: 2342.338757
+2025-08-08 22-48-06 INFO     Valid HITS@1_N-N_head at step 400: 0.025148
+2025-08-08 22-48-06 INFO     Valid HITS@3_N-N_head at step 400: 0.072485
+2025-08-08 22-48-06 INFO     Valid HITS@10_N-N_head at step 400: 0.162722
+2025-08-08 22-48-06 INFO     Valid MRR_N-1_head at step 400: 0.003297
+2025-08-08 22-48-06 INFO     Valid MR_N-1_head at step 400: 6219.516689
+2025-08-08 22-48-06 INFO     Valid HITS@1_N-1_head at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@3_N-1_head at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@10_N-1_head at step 400: 0.009346
+2025-08-08 22-48-06 INFO     Valid MRR_1-N_head at step 400: 0.183028
+2025-08-08 22-48-06 INFO     Valid MR_1-N_head at step 400: 1188.501706
+2025-08-08 22-48-06 INFO     Valid HITS@1_1-N_head at step 400: 0.092150
+2025-08-08 22-48-06 INFO     Valid HITS@3_1-N_head at step 400: 0.180887
+2025-08-08 22-48-06 INFO     Valid HITS@10_1-N_head at step 400: 0.382253
+2025-08-08 22-48-06 INFO     Valid MRR_1-1_head at step 400: 0.041587
+2025-08-08 22-48-06 INFO     Valid MR_1-1_head at step 400: 4606.314286
+2025-08-08 22-48-06 INFO     Valid HITS@1_1-1_head at step 400: 0.028571
+2025-08-08 22-48-06 INFO     Valid HITS@3_1-1_head at step 400: 0.028571
+2025-08-08 22-48-06 INFO     Valid HITS@10_1-1_head at step 400: 0.085714
+2025-08-08 22-48-06 INFO     Valid MRR_N-N_tail at step 400: 0.000249
+2025-08-08 22-48-06 INFO     Valid MR_N-N_tail at step 400: 12312.656805
+2025-08-08 22-48-06 INFO     Valid HITS@1_N-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@3_N-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@10_N-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid MRR_N-1_tail at step 400: 0.000083
+2025-08-08 22-48-06 INFO     Valid MR_N-1_tail at step 400: 13873.534045
+2025-08-08 22-48-06 INFO     Valid HITS@1_N-1_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@3_N-1_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@10_N-1_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid MRR_1-N_tail at step 400: 0.000452
+2025-08-08 22-48-06 INFO     Valid MR_1-N_tail at step 400: 8544.617747
+2025-08-08 22-48-06 INFO     Valid HITS@1_1-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@3_1-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@10_1-N_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid MRR_1-1_tail at step 400: 0.000306
+2025-08-08 22-48-06 INFO     Valid MR_1-1_tail at step 400: 8441.028571
+2025-08-08 22-48-06 INFO     Valid HITS@1_1-1_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@3_1-1_tail at step 400: 0.000000
+2025-08-08 22-48-06 INFO     Valid HITS@10_1-1_tail at step 400: 0.000000
+2025-08-08 22-48-07 INFO     Max MRR, now evaluate test dataset
+2025-08-08 22-48-44 INFO     Training average loss at step 500: 0.864707
+2025-08-08 22-49-21 INFO     Evaluating the model... (0/878)
+2025-08-08 22-49-25 INFO     Evaluating the model... (200/878)
+2025-08-08 22-49-29 INFO     Evaluating the model... (400/878)
+2025-08-08 22-49-37 INFO     Evaluating the model... (600/878)
+2025-08-08 22-49-40 INFO     Evaluating the model... (800/878)
+2025-08-08 22-49-42 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-49-46 INFO     Evaluating the model... (0/878)
+2025-08-08 22-49-50 INFO     Evaluating the model... (200/878)
+2025-08-08 22-49-54 INFO     Evaluating the model... (400/878)
+2025-08-08 22-50-01 INFO     Evaluating the model... (600/878)
+2025-08-08 22-50-05 INFO     Evaluating the model... (800/878)
+2025-08-08 22-50-07 INFO     Valid MRR at step 600: 0.030477
+2025-08-08 22-50-07 INFO     Valid MR at step 600: 7897.256132
+2025-08-08 22-50-07 INFO     Valid HITS@1 at step 600: 0.012835
+2025-08-08 22-50-07 INFO     Valid HITS@3 at step 600: 0.029663
+2025-08-08 22-50-07 INFO     Valid HITS@10 at step 600: 0.066172
+2025-08-08 22-50-07 INFO     Valid MRR_N-N_head at step 600: 0.069110
+2025-08-08 22-50-07 INFO     Valid MR_N-N_head at step 600: 2220.073964
+2025-08-08 22-50-07 INFO     Valid HITS@1_N-N_head at step 600: 0.028107
+2025-08-08 22-50-07 INFO     Valid HITS@3_N-N_head at step 600: 0.057692
+2025-08-08 22-50-07 INFO     Valid HITS@10_N-N_head at step 600: 0.156805
+2025-08-08 22-50-07 INFO     Valid MRR_N-1_head at step 600: 0.004348
+2025-08-08 22-50-07 INFO     Valid MR_N-1_head at step 600: 6008.675567
+2025-08-08 22-50-07 INFO     Valid HITS@1_N-1_head at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@3_N-1_head at step 600: 0.002670
+2025-08-08 22-50-07 INFO     Valid HITS@10_N-1_head at step 600: 0.012016
+2025-08-08 22-50-07 INFO     Valid MRR_1-N_head at step 600: 0.187982
+2025-08-08 22-50-07 INFO     Valid MR_1-N_head at step 600: 1116.911263
+2025-08-08 22-50-07 INFO     Valid HITS@1_1-N_head at step 600: 0.085324
+2025-08-08 22-50-07 INFO     Valid HITS@3_1-N_head at step 600: 0.211604
+2025-08-08 22-50-07 INFO     Valid HITS@10_1-N_head at step 600: 0.392491
+2025-08-08 22-50-07 INFO     Valid MRR_1-1_head at step 600: 0.038732
+2025-08-08 22-50-07 INFO     Valid MR_1-1_head at step 600: 3959.828571
+2025-08-08 22-50-07 INFO     Valid HITS@1_1-1_head at step 600: 0.028571
+2025-08-08 22-50-07 INFO     Valid HITS@3_1-1_head at step 600: 0.028571
+2025-08-08 22-50-07 INFO     Valid HITS@10_1-1_head at step 600: 0.057143
+2025-08-08 22-50-07 INFO     Valid MRR_N-N_tail at step 600: 0.000239
+2025-08-08 22-50-07 INFO     Valid MR_N-N_tail at step 600: 12093.323964
+2025-08-08 22-50-07 INFO     Valid HITS@1_N-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@3_N-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@10_N-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid MRR_N-1_tail at step 600: 0.000087
+2025-08-08 22-50-07 INFO     Valid MR_N-1_tail at step 600: 13755.419226
+2025-08-08 22-50-07 INFO     Valid HITS@1_N-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@3_N-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@10_N-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid MRR_1-N_tail at step 600: 0.000634
+2025-08-08 22-50-07 INFO     Valid MR_1-N_tail at step 600: 8436.532423
+2025-08-08 22-50-07 INFO     Valid HITS@1_1-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@3_1-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@10_1-N_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid MRR_1-1_tail at step 600: 0.000866
+2025-08-08 22-50-07 INFO     Valid MR_1-1_tail at step 600: 7738.942857
+2025-08-08 22-50-07 INFO     Valid HITS@1_1-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@3_1-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Valid HITS@10_1-1_tail at step 600: 0.000000
+2025-08-08 22-50-07 INFO     Max MRR, now evaluate test dataset
+2025-08-08 22-51-10 INFO     Evaluating the model... (0/878)
+2025-08-08 22-51-14 INFO     Evaluating the model... (200/878)
+2025-08-08 22-51-18 INFO     Evaluating the model... (400/878)
+2025-08-08 22-51-26 INFO     Evaluating the model... (600/878)
+2025-08-08 22-51-29 INFO     Evaluating the model... (800/878)
+2025-08-08 22-51-31 INFO     Evaluating on Valid Dataset...
+2025-08-08 22-51-35 INFO     Evaluating the model... (0/878)
+2025-08-08 22-51-39 INFO     Evaluating the model... (200/878)
+2025-08-08 22-51-43 INFO     Evaluating the model... (400/878)
+2025-08-08 22-51-51 INFO     Evaluating the model... (600/878)
+2025-08-08 22-51-55 INFO     Evaluating the model... (800/878)
+2025-08-08 22-51-57 INFO     Valid MRR at step 800: 0.029903
+2025-08-08 22-51-57 INFO     Valid MR at step 800: 7677.352253
+2025-08-08 22-51-57 INFO     Valid HITS@1 at step 800: 0.012550
+2025-08-08 22-51-57 INFO     Valid HITS@3 at step 800: 0.029663
+2025-08-08 22-51-57 INFO     Valid HITS@10 at step 800: 0.063320
+2025-08-08 22-51-57 INFO     Valid MRR_N-N_head at step 800: 0.065870
+2025-08-08 22-51-57 INFO     Valid MR_N-N_head at step 800: 2085.102071
+2025-08-08 22-51-57 INFO     Valid HITS@1_N-N_head at step 800: 0.025148
+2025-08-08 22-51-57 INFO     Valid HITS@3_N-N_head at step 800: 0.056213
+2025-08-08 22-51-57 INFO     Valid HITS@10_N-N_head at step 800: 0.149408
+2025-08-08 22-51-57 INFO     Valid MRR_N-1_head at step 800: 0.004571
+2025-08-08 22-51-57 INFO     Valid MR_N-1_head at step 800: 5795.918558
+2025-08-08 22-51-57 INFO     Valid HITS@1_N-1_head at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@3_N-1_head at step 800: 0.002670
+2025-08-08 22-51-57 INFO     Valid HITS@10_N-1_head at step 800: 0.009346
+2025-08-08 22-51-57 INFO     Valid MRR_1-N_head at step 800: 0.187408
+2025-08-08 22-51-57 INFO     Valid MR_1-N_head at step 800: 988.470990
+2025-08-08 22-51-57 INFO     Valid HITS@1_1-N_head at step 800: 0.088737
+2025-08-08 22-51-57 INFO     Valid HITS@3_1-N_head at step 800: 0.215017
+2025-08-08 22-51-57 INFO     Valid HITS@10_1-N_head at step 800: 0.375427
+2025-08-08 22-51-57 INFO     Valid MRR_1-1_head at step 800: 0.039220
+2025-08-08 22-51-57 INFO     Valid MR_1-1_head at step 800: 3351.257143
+2025-08-08 22-51-57 INFO     Valid HITS@1_1-1_head at step 800: 0.028571
+2025-08-08 22-51-57 INFO     Valid HITS@3_1-1_head at step 800: 0.028571
+2025-08-08 22-51-57 INFO     Valid HITS@10_1-1_head at step 800: 0.085714
+2025-08-08 22-51-57 INFO     Valid MRR_N-N_tail at step 800: 0.000247
+2025-08-08 22-51-57 INFO     Valid MR_N-N_tail at step 800: 11765.584320
+2025-08-08 22-51-57 INFO     Valid HITS@1_N-N_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@3_N-N_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@10_N-N_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid MRR_N-1_tail at step 800: 0.000091
+2025-08-08 22-51-57 INFO     Valid MR_N-1_tail at step 800: 13543.472630
+2025-08-08 22-51-57 INFO     Valid HITS@1_N-1_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@3_N-1_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@10_N-1_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid MRR_1-N_tail at step 800: 0.000888
+2025-08-08 22-51-57 INFO     Valid MR_1-N_tail at step 800: 8209.795222
+2025-08-08 22-51-57 INFO     Valid HITS@1_1-N_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@3_1-N_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@10_1-N_tail at step 800: 0.003413
+2025-08-08 22-51-57 INFO     Valid MRR_1-1_tail at step 800: 0.003100
+2025-08-08 22-51-57 INFO     Valid MR_1-1_tail at step 800: 7318.371429
+2025-08-08 22-51-57 INFO     Valid HITS@1_1-1_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@3_1-1_tail at step 800: 0.000000
+2025-08-08 22-51-57 INFO     Valid HITS@10_1-1_tail at step 800: 0.000000
+2025-08-08 22-53-07 INFO     Evaluating the model... (0/1024)
+2025-08-08 22-53-11 INFO     Evaluating the model... (200/1024)
+2025-08-08 22-53-15 INFO     Evaluating the model... (400/1024)
+2025-08-08 22-53-23 INFO     Evaluating the model... (600/1024)
+2025-08-08 22-53-27 INFO     Evaluating the model... (800/1024)
+2025-08-08 22-53-31 INFO     Evaluating the model... (1000/1024)
+2025-08-08 22-53-32 INFO     Performance plots saved to D:/VSWorkSpace/Python/graph-task4/results\TransE_20250808_224314\visualizations\TransE_performance.png
+2025-08-08 22-53-32 INFO     Evaluating on Test Dataset...
+2025-08-08 22-53-36 INFO     Evaluating the model... (0/1024)
+2025-08-08 22-53-39 INFO     Evaluating the model... (200/1024)
+2025-08-08 22-53-43 INFO     Evaluating the model... (400/1024)
+2025-08-08 22-53-51 INFO     Evaluating the model... (600/1024)
+2025-08-08 22-53-55 INFO     Evaluating the model... (800/1024)
+2025-08-08 22-53-59 INFO     Evaluating the model... (1000/1024)
+2025-08-08 22-54-00 INFO     Test MRR at step 1000: 0.029240
+2025-08-08 22-54-00 INFO     Test MR at step 1000: 7536.309384
+2025-08-08 22-54-00 INFO     Test HITS@1 at step 1000: 0.013441
+2025-08-08 22-54-00 INFO     Test HITS@3 at step 1000: 0.028592
+2025-08-08 22-54-00 INFO     Test HITS@10 at step 1000: 0.058162
+2025-08-08 22-54-00 INFO     Test MRR_N-N_head at step 1000: 0.065346
+2025-08-08 22-54-00 INFO     Test MR_N-N_head at step 1000: 1893.112403
+2025-08-08 22-54-00 INFO     Test HITS@1_N-N_head at step 1000: 0.023256
+2025-08-08 22-54-00 INFO     Test HITS@3_N-N_head at step 1000: 0.056848
+2025-08-08 22-54-00 INFO     Test HITS@10_N-N_head at step 1000: 0.151163
+2025-08-08 22-54-00 INFO     Test MRR_N-1_head at step 1000: 0.003855
+2025-08-08 22-54-00 INFO     Test MR_N-1_head at step 1000: 5584.822072
+2025-08-08 22-54-00 INFO     Test HITS@1_N-1_head at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_N-1_head at step 1000: 0.001126
+2025-08-08 22-54-00 INFO     Test HITS@10_N-1_head at step 1000: 0.007883
+2025-08-08 22-54-00 INFO     Test MRR_1-N_head at step 1000: 0.193371
+2025-08-08 22-54-00 INFO     Test MR_1-N_head at step 1000: 1419.146707
+2025-08-08 22-54-00 INFO     Test HITS@1_1-N_head at step 1000: 0.110778
+2025-08-08 22-54-00 INFO     Test HITS@3_1-N_head at step 1000: 0.212575
+2025-08-08 22-54-00 INFO     Test HITS@10_1-N_head at step 1000: 0.335329
+2025-08-08 22-54-00 INFO     Test MRR_1-1_head at step 1000: 0.010635
+2025-08-08 22-54-00 INFO     Test MR_1-1_head at step 1000: 5680.940000
+2025-08-08 22-54-00 INFO     Test HITS@1_1-1_head at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_1-1_head at step 1000: 0.020000
+2025-08-08 22-54-00 INFO     Test HITS@10_1-1_head at step 1000: 0.020000
+2025-08-08 22-54-00 INFO     Test MRR_N-N_tail at step 1000: 0.000163
+2025-08-08 22-54-00 INFO     Test MR_N-N_tail at step 1000: 11403.421189
+2025-08-08 22-54-00 INFO     Test HITS@1_N-N_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_N-N_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@10_N-N_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test MRR_N-1_tail at step 1000: 0.000105
+2025-08-08 22-54-00 INFO     Test MR_N-1_tail at step 1000: 13221.063063
+2025-08-08 22-54-00 INFO     Test HITS@1_N-1_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_N-1_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@10_N-1_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test MRR_1-N_tail at step 1000: 0.000686
+2025-08-08 22-54-00 INFO     Test MR_1-N_tail at step 1000: 8057.092814
+2025-08-08 22-54-00 INFO     Test HITS@1_1-N_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_1-N_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@10_1-N_tail at step 1000: 0.002994
+2025-08-08 22-54-00 INFO     Test MRR_1-1_tail at step 1000: 0.001660
+2025-08-08 22-54-00 INFO     Test MR_1-1_tail at step 1000: 7966.480000
+2025-08-08 22-54-00 INFO     Test HITS@1_1-1_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@3_1-1_tail at step 1000: 0.000000
+2025-08-08 22-54-00 INFO     Test HITS@10_1-1_tail at step 1000: 0.000000

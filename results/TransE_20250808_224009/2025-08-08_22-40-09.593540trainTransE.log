@@ -1,0 +1,55 @@
+2025-08-08 22-40-09 INFO     Loading data...
+2025-08-08 22-40-11 INFO     Model: TransE
+2025-08-08 22-40-11 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 22-40-11 INFO     Model Parameter Configuration:
+2025-08-08 22-40-11 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 22-40-11 INFO     Parameter entity_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-40-11 INFO     Parameter relation_embedding.weight: torch.Size([14541, 100]), require_grad = True
+2025-08-08 22-40-12 INFO     Ramdomly Initializing Model...
+2025-08-08 22-40-12 INFO     Start Training...
+2025-08-08 22-40-12 INFO     init_step = 0
+2025-08-08 22-40-12 INFO     batch_size = 1024
+2025-08-08 22-40-12 INFO     hidden_dim = 100
+2025-08-08 22-40-12 INFO     lmbda = 0.000000
+2025-08-08 22-40-12 INFO     learning_rate = 0
+2025-08-08 22-40-24 INFO     Evaluating the model... (0/8768)
+2025-08-08 22-40-27 INFO     Evaluating the model... (200/8768)
+2025-08-08 22-40-31 INFO     Evaluating the model... (400/8768)
+2025-08-08 22-40-35 INFO     Evaluating the model... (600/8768)
+2025-08-08 22-40-38 INFO     Evaluating the model... (800/8768)
+2025-08-08 22-40-42 INFO     Evaluating the model... (1000/8768)
+2025-08-08 22-40-46 INFO     Evaluating the model... (1200/8768)
+2025-08-08 22-40-49 INFO     Evaluating the model... (1400/8768)
+2025-08-08 22-40-53 INFO     Evaluating the model... (1600/8768)
+2025-08-08 22-40-57 INFO     Evaluating the model... (1800/8768)
+2025-08-08 22-41-00 INFO     Evaluating the model... (2000/8768)
+2025-08-08 22-41-04 INFO     Evaluating the model... (2200/8768)
+2025-08-08 22-41-08 INFO     Evaluating the model... (2400/8768)
+2025-08-08 22-41-11 INFO     Evaluating the model... (2600/8768)
+2025-08-08 22-41-15 INFO     Evaluating the model... (2800/8768)
+2025-08-08 22-41-19 INFO     Evaluating the model... (3000/8768)
+2025-08-08 22-41-23 INFO     Evaluating the model... (3200/8768)
+2025-08-08 22-41-27 INFO     Evaluating the model... (3400/8768)
+2025-08-08 22-41-31 INFO     Evaluating the model... (3600/8768)
+2025-08-08 22-41-35 INFO     Evaluating the model... (3800/8768)
+2025-08-08 22-41-39 INFO     Evaluating the model... (4000/8768)
+2025-08-08 22-41-43 INFO     Evaluating the model... (4200/8768)
+2025-08-08 22-41-52 INFO     Evaluating the model... (4400/8768)
+2025-08-08 22-41-56 INFO     Evaluating the model... (4600/8768)
+2025-08-08 22-41-59 INFO     Evaluating the model... (4800/8768)
+2025-08-08 22-42-03 INFO     Evaluating the model... (5000/8768)
+2025-08-08 22-42-06 INFO     Evaluating the model... (5200/8768)
+2025-08-08 22-42-10 INFO     Evaluating the model... (5400/8768)
+2025-08-08 22-42-14 INFO     Evaluating the model... (5600/8768)
+2025-08-08 22-42-18 INFO     Evaluating the model... (5800/8768)
+2025-08-08 22-42-21 INFO     Evaluating the model... (6000/8768)
+2025-08-08 22-42-25 INFO     Evaluating the model... (6200/8768)
+2025-08-08 22-42-28 INFO     Evaluating the model... (6400/8768)
+2025-08-08 22-42-32 INFO     Evaluating the model... (6600/8768)
+2025-08-08 22-42-35 INFO     Evaluating the model... (6800/8768)
+2025-08-08 22-42-39 INFO     Evaluating the model... (7000/8768)
+2025-08-08 22-42-43 INFO     Evaluating the model... (7200/8768)
+2025-08-08 22-42-46 INFO     Evaluating the model... (7400/8768)
+2025-08-08 22-42-50 INFO     Evaluating the model... (7600/8768)
+2025-08-08 22-42-53 INFO     Evaluating the model... (7800/8768)
+2025-08-08 22-42-57 INFO     Evaluating the model... (8000/8768)

@@ -1,0 +1,70 @@
+2025-08-08 21-21-18 INFO     Loading data...
+2025-08-08 21-21-18 INFO     Model: RotatE
+2025-08-08 21-21-18 INFO     Data Path: D:/VSWorkSpace/Python/graph-task4/data/FB15k-237
+2025-08-08 21-21-18 INFO     Model Parameter Configuration:
+2025-08-08 21-21-18 INFO     Parameter gamma: torch.Size([1]), require_grad = False
+2025-08-08 21-21-18 INFO     Parameter entity_embedding.weight: torch.Size([14541, 50]), require_grad = True
+2025-08-08 21-21-18 INFO     Parameter relation_embedding.weight: torch.Size([237, 25]), require_grad = True
+2025-08-08 21-21-19 INFO     Ramdomly Initializing Model...
+2025-08-08 21-21-19 INFO     Start Training...
+2025-08-08 21-21-19 INFO     init_step = 0
+2025-08-08 21-21-19 INFO     batch_size = 128
+2025-08-08 21-21-19 INFO     hidden_dim = 50
+2025-08-08 21-21-19 INFO     lmbda = 0.000000
+2025-08-08 21-21-19 INFO     learning_rate = 0
+2025-08-08 21-21-30 INFO     Evaluating the model... (0/8768)
+2025-08-08 21-21-56 INFO     Evaluating the model... (200/8768)
+2025-08-08 21-22-23 INFO     Evaluating the model... (400/8768)
+2025-08-08 21-22-51 INFO     Evaluating the model... (600/8768)
+2025-08-08 21-23-23 INFO     Evaluating the model... (800/8768)
+2025-08-08 21-23-54 INFO     Evaluating the model... (1000/8768)
+2025-08-08 21-24-24 INFO     Evaluating the model... (1200/8768)
+2025-08-08 21-24-54 INFO     Evaluating the model... (1400/8768)
+2025-08-08 21-25-25 INFO     Evaluating the model... (1600/8768)
+2025-08-08 21-25-55 INFO     Evaluating the model... (1800/8768)
+2025-08-08 21-26-26 INFO     Evaluating the model... (2000/8768)
+2025-08-08 21-26-57 INFO     Evaluating the model... (2200/8768)
+2025-08-08 21-27-28 INFO     Evaluating the model... (2400/8768)
+2025-08-08 21-27-59 INFO     Evaluating the model... (2600/8768)
+2025-08-08 21-28-29 INFO     Evaluating the model... (2800/8768)
+2025-08-08 21-29-00 INFO     Evaluating the model... (3000/8768)
+2025-08-08 21-29-30 INFO     Evaluating the model... (3200/8768)
+2025-08-08 21-30-01 INFO     Evaluating the model... (3400/8768)
+2025-08-08 21-30-33 INFO     Evaluating the model... (3600/8768)
+2025-08-08 21-31-04 INFO     Evaluating the model... (3800/8768)
+2025-08-08 21-31-35 INFO     Evaluating the model... (4000/8768)
+2025-08-08 21-32-05 INFO     Evaluating the model... (4200/8768)
+2025-08-08 21-32-41 INFO     Evaluating the model... (4400/8768)
+2025-08-08 21-33-12 INFO     Evaluating the model... (4600/8768)
+2025-08-08 21-33-43 INFO     Evaluating the model... (4800/8768)
+2025-08-08 21-34-14 INFO     Evaluating the model... (5000/8768)
+2025-08-08 21-34-46 INFO     Evaluating the model... (5200/8768)
+2025-08-08 21-35-17 INFO     Evaluating the model... (5400/8768)
+2025-08-08 21-35-48 INFO     Evaluating the model... (5600/8768)
+2025-08-08 21-36-18 INFO     Evaluating the model... (5800/8768)
+2025-08-08 21-36-49 INFO     Evaluating the model... (6000/8768)
+2025-08-08 21-37-20 INFO     Evaluating the model... (6200/8768)
+2025-08-08 21-37-51 INFO     Evaluating the model... (6400/8768)
+2025-08-08 21-38-22 INFO     Evaluating the model... (6600/8768)
+2025-08-08 21-38-54 INFO     Evaluating the model... (6800/8768)
+2025-08-08 21-39-25 INFO     Evaluating the model... (7000/8768)
+2025-08-08 21-39-56 INFO     Evaluating the model... (7200/8768)
+2025-08-08 21-40-26 INFO     Evaluating the model... (7400/8768)
+2025-08-08 21-40-56 INFO     Evaluating the model... (7600/8768)
+2025-08-08 21-41-27 INFO     Evaluating the model... (7800/8768)
+2025-08-08 21-41-58 INFO     Evaluating the model... (8000/8768)
+2025-08-08 21-42-28 INFO     Evaluating the model... (8200/8768)
+2025-08-08 21-42-59 INFO     Evaluating the model... (8400/8768)
+2025-08-08 21-43-30 INFO     Evaluating the model... (8600/8768)
+2025-08-08 21-43-58 INFO     Training average loss at step 0: 4.441675
+2025-08-08 21-43-58 INFO     Evaluating on Valid Dataset...
+2025-08-08 21-44-02 INFO     Evaluating the model... (0/8768)
+2025-08-08 21-44-33 INFO     Evaluating the model... (200/8768)
+2025-08-08 21-45-03 INFO     Evaluating the model... (400/8768)
+2025-08-08 21-45-34 INFO     Evaluating the model... (600/8768)
+2025-08-08 21-46-05 INFO     Evaluating the model... (800/8768)
+2025-08-08 21-46-37 INFO     Evaluating the model... (1000/8768)
+2025-08-08 21-47-08 INFO     Evaluating the model... (1200/8768)
+2025-08-08 21-47-39 INFO     Evaluating the model... (1400/8768)
+2025-08-08 21-48-10 INFO     Evaluating the model... (1600/8768)
+2025-08-08 21-48-39 INFO     Evaluating the model... (1800/8768)
